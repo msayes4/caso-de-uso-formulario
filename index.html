@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario Caso de Uso</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+    }
+    h1 {
+      text-align: center;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+    textarea, input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #999;
+      resize: vertical;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .noprint {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Formulario de Caso de Uso</h1>
+
+  <label for="nombre">Nombre del Caso de Uso</label>
+  <input type="text" id="nombre" />
+
+  <label for="actor">Actor(es)</label>
+  <input type="text" id="actor" />
+
+  <label for="descripcion">Descripción</label>
+  <textarea id="descripcion" rows="3"></textarea>
+
+  <label for="precondiciones">Precondiciones</label>
+  <textarea id="precondiciones" rows="3"></textarea>
+
+  <label for="flujo">Flujo Principal</label>
+  <textarea id="flujo" rows="4"></textarea>
+
+  <label for="alternativos">Flujos Alternativos</label>
+  <textarea id="alternativos" rows="3"></textarea>
+
+  <label for="postcondiciones">Postcondiciones</label>
+  <textarea id="postcondiciones" rows="3"></textarea>
+
+  <label for="requisitos">Requisitos Especiales</label>
+  <textarea id="requisitos" rows="3"></textarea>
+
+  <label for="frecuencia">Frecuencia de Uso</label>
+  <input type="text" id="frecuencia" />
+
+  <label for="notas">Notas Adicionales</label>
+  <textarea id="notas" rows="3"></textarea>
+
+  <div class="noprint">
+    <button onclick="window.print()">Imprimir / Guardar PDF</button>
+  </div>
+</body>
+</html>
